@@ -1,0 +1,24 @@
+:root {
+    /* Light Theme (default) */
+    --bg-primary: #ffffff;
+    --bg-secondary: #f5f5f5;
+    --text-primary: #09304d;
+    --text-secondary: #4a4a4a;
+    --accent-color: #4aa3df;
+    --nav-bg: #09304d;
+    --nav-text: #ffffff;
+    --footer-bg: #09304d;
+    --footer-text: #ffffff;
+}
+
+[data-theme="dark"] {
+    --bg-primary: #121212;
+    --bg-secondary: #1e1e1e;
+    --text-primary: #ffffff;
+    --text-secondary: #e0e0e0;
+    --accent-color: #4aa3df;
+    --nav-bg: #09304d;
+    --nav-text: #ffffff;
+    --footer-bg: #09304d;
+    --footer-text: #ffffff;
+} 
